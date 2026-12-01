@@ -88,5 +88,19 @@
  "Torggatan 4 i Götene., Götene kommun": {
   "lat": 58.5278251,
   "lng": 13.4945429
- }
+ },
+ "Forshems kyrka, Götene kommun": {
+  "lat": 58.6198005,
+  "lng": 13.4901381
+ },
+ "Hangelösa kyrka, Götene kommun": {
+  "lat": 58.4731731,
+  "lng": 13.329197
+ },
+ "Husabygården, Husaby, Götene kommun": null,
+ "Husaby, Götene kommun": {
+  "lat": 58.5243056,
+  "lng": 13.3777651
+ },
+ "Forshems församlingshem, Götene kommun": null
 }
